@@ -1,0 +1,89 @@
+*{
+    box-sizing:content-box;
+    margin:0;
+    background-color:#05020f;
+    width: 100%;
+    height: 200vh;
+}
+.container{
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+}
+.minibar{
+    display:flex;
+    justify-content:flex-start;
+    margin-top:50px;
+    margin-bottom:30px;
+    width: 80%;
+    height: 3%;
+    background-image:url(buh3.png);
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size:cover;
+    border-radius:30px;
+}
+.minibar .fa-solid {
+    margin-left:10px;
+    margin-right:20px;
+    margin-top:1%;
+    width: 5%;
+    font-size:150%;
+    height: 100%;
+    color:#b48ead;
+    background-color:rgba(0,0,0,0)
+}
+.namebar{
+    display:flex;
+    margin:30px;
+    width: 60%;
+    height: 10%;
+    background-image:url(buh3.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size:cover;
+    border-radius:30px;
+    font-family: "Rock Salt", cursive;
+    color:white;
+    font-size:50px;
+}
+.text{
+    margin-left:10px;
+    margin-top:25px;
+    background-color:rgba(0,0,0,0);
+    width: 100%;
+    height: 100%;
+}
+.color{
+    color:#b48ead
+}
+.mainbar{
+    margin:30px;
+    width: 80%;
+    height: 15%;
+    background-image:url(buh-.png);
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size:cover;
+    border-radius:30px;
+}
+.social{
+    margin:30px;
+    width: 60%;
+    height: 5%;
+    background-image:url(buh-.png);
+    background-position:top;
+    background-repeat: no-repeat;
+    background-size:cover;
+    border-radius:30px;
+}
+.repos{
+    margin:30px;
+    width: 80%;
+    height: 20%;
+    background-image:url(buh-.png);
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size:cover;
+    border-radius:30px;
+}
